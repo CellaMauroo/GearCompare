@@ -18,6 +18,9 @@ jobs:
         with:
           node-version: '22'
       - run: npm install
+      - name: Diagn�stico da instala��o
+        if: failure()
+        run: tail -n 120 /home/runner/.npm/_logs/*-debug-0.log
       - run: npm run lint
       - run: npm run typecheck
       - run: npm test
