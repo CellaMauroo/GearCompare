@@ -1,0 +1,28 @@
+name: Monitoramento
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  health-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verificar aplica��o publicada
+        env:
+          APP_URL: ${{ vars.APP_URL }}
+        run: |
+          test -n "$APP_URL" || { echo 'Configure APP_URL nas vari�veis do reposit�rio'; exit 1; }
+          for attempt in 1 2 3; do
+            if curl --fail --location --silent --show-error --max-time 30 "$APP_URL" | grep -q 'GearCompare'; then
+              echo "Aplica��o dispon�vel na tentativa $attempt"
+              exit 0
+            fi
+            echo "Tentativa $attempt falhou"
+            sleep 10
+          done
+          echo 'Aplica��o indispon�vel ou sem conte�do esperado'
+          exit 1
