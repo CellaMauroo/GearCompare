@@ -31,7 +31,7 @@ npm run dev
 
 ## Segurança
 
-O lockfile fixa versões de dependências. `npm audit --audit-level=high` bloqueia vulnerabilidades altas ou críticas relatadas pelo registro. ESLint e TypeScript fazem análise estática do código. Não há credenciais no frontend; qualquer token de deploy futuro deverá ficar nos secrets do GitHub. Varredura de segredos dedicada e análise SAST serão acrescentadas em PR separado e demonstradas no pipeline.
+O lockfile fixa versões de dependências. `npm audit --audit-level=high` bloqueia vulnerabilidades altas ou críticas relatadas pelo registro. ESLint e TypeScript fazem análise estática do código. O workflow de segurança executa CodeQL e TruffleHog nos pull requests. Não há credenciais no frontend; eventuais tokens de deploy ficam em secrets do GitHub.
 
 ## Build, artefato e deploy
 

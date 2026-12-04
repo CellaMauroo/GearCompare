@@ -18,7 +18,7 @@ jobs:
         with:
           node-version: '22'
           cache: npm
-      - run: npm install
+      - run: npm ci
       - run: npm run lint
       - run: npm run typecheck
       - run: npm test
@@ -28,9 +28,4 @@ jobs:
         with:
           name: gearcompare-dist
           path: dist/
-          if-no-files-found: error
-      - uses: actions/upload-artifact@v4
-        with:
-          name: npm-lockfile
-          path: package-lock.json
           if-no-files-found: error
