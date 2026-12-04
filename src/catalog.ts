@@ -29,63 +29,63 @@ const sources = {
 
 type Seed = [brand: Product['brand'], name: string, connection: Connection, specs: Record<string, string | null>]
 const mouse: Seed[] = [
-  ['Logitech G', 'PRO X SUPERLIGHT 2', 'Sem fio', { Formato: 'Sim�trico', Sensor: 'HERO 2', Peso: '60 g' }],
-  ['Logitech G', 'G502 X LIGHTSPEED', 'Sem fio', { Formato: 'Ergon�mico', Sensor: 'HERO 25K', Peso: null }],
-  ['Logitech G', 'G309 LIGHTSPEED', 'Sem fio', { Formato: 'Sim�trico', Sensor: 'HERO 25K', Peso: null }],
-  ['Logitech G', 'G502 X', 'Com fio', { Formato: 'Ergon�mico', Sensor: 'HERO 25K', Peso: null }],
-  ['Logitech G', 'G705', 'Sem fio', { Formato: 'Ergon�mico', Sensor: null, Peso: null }],
-  ['Razer', 'DeathAdder V3 Pro', 'Sem fio', { Formato: 'Ergon�mico', Sensor: 'Focus Pro 30K', Peso: null }],
-  ['Razer', 'Viper V3 Pro', 'Sem fio', { Formato: 'Sim�trico', Sensor: 'Focus Pro 35K Gen-2', Peso: null }],
-  ['Razer', 'Basilisk V3 Pro', 'Sem fio', { Formato: 'Ergon�mico', Sensor: 'Focus Pro 30K', Peso: null }],
-  ['Razer', 'Cobra Pro', 'Sem fio', { Formato: 'Sim�trico', Sensor: 'Focus Pro 30K', Peso: null }],
-  ['Razer', 'DeathAdder V3', 'Com fio', { Formato: 'Ergon�mico', Sensor: 'Focus Pro 30K', Peso: null }],
+  ['Logitech G', 'PRO X SUPERLIGHT 2', 'Sem fio', { Formato: 'Simétrico', Sensor: 'HERO 2', Peso: '60 g' }],
+  ['Logitech G', 'G502 X LIGHTSPEED', 'Sem fio', { Formato: 'Ergonômico', Sensor: 'HERO 25K', Peso: null }],
+  ['Logitech G', 'G309 LIGHTSPEED', 'Sem fio', { Formato: 'Simétrico', Sensor: 'HERO 25K', Peso: null }],
+  ['Logitech G', 'G502 X', 'Com fio', { Formato: 'Ergonômico', Sensor: 'HERO 25K', Peso: null }],
+  ['Logitech G', 'G705', 'Sem fio', { Formato: 'Ergonômico', Sensor: null, Peso: null }],
+  ['Razer', 'DeathAdder V3 Pro', 'Sem fio', { Formato: 'Ergonômico', Sensor: 'Focus Pro 30K', Peso: null }],
+  ['Razer', 'Viper V3 Pro', 'Sem fio', { Formato: 'Simétrico', Sensor: 'Focus Pro 35K Gen-2', Peso: null }],
+  ['Razer', 'Basilisk V3 Pro', 'Sem fio', { Formato: 'Ergonômico', Sensor: 'Focus Pro 30K', Peso: null }],
+  ['Razer', 'Cobra Pro', 'Sem fio', { Formato: 'Simétrico', Sensor: 'Focus Pro 30K', Peso: null }],
+  ['Razer', 'DeathAdder V3', 'Com fio', { Formato: 'Ergonômico', Sensor: 'Focus Pro 30K', Peso: null }],
 ]
 const teclado: Seed[] = [
-  ['Logitech G', 'G515 LIGHTSPEED TKL', 'Sem fio', { Tamanho: 'TKL', Switch: 'Mec�nico de baixo perfil', Ilumina��o: 'RGB' }],
-  ['Logitech G', 'G915 X LIGHTSPEED TKL', 'Sem fio', { Tamanho: 'TKL', Switch: 'Mec�nico de baixo perfil', Ilumina��o: 'RGB' }],
-  ['Logitech G', 'PRO X TKL', 'Sem fio', { Tamanho: 'TKL', Switch: 'Mec�nico', Ilumina��o: 'RGB' }],
-  ['Logitech G', 'G413 SE', 'Com fio', { Tamanho: 'Completo', Switch: 'Mec�nico', Ilumina��o: null }],
-  ['Logitech G', 'G713', 'Com fio', { Tamanho: 'TKL', Switch: 'Mec�nico', Ilumina��o: 'RGB' }],
-  ['Razer', 'Huntsman V3 Pro Tenkeyless', 'Com fio', { Tamanho: 'TKL', Switch: '�ptico anal�gico', Ilumina��o: 'RGB' }],
-  ['Razer', 'BlackWidow V4 Pro', 'Com fio', { Tamanho: 'Completo', Switch: 'Mec�nico', Ilumina��o: 'RGB' }],
-  ['Razer', 'DeathStalker V2 Pro Tenkeyless', 'Sem fio', { Tamanho: 'TKL', Switch: '�ptico de baixo perfil', Ilumina��o: 'RGB' }],
-  ['Razer', 'Ornata V3 Tenkeyless', 'Com fio', { Tamanho: 'TKL', Switch: 'Mecha-membrana', Ilumina��o: 'RGB' }],
-  ['Razer', 'BlackWidow V4 Tenkeyless HyperSpeed', 'Sem fio', { Tamanho: 'TKL', Switch: 'Mec�nico', Ilumina��o: 'RGB' }],
+  ['Logitech G', 'G515 LIGHTSPEED TKL', 'Sem fio', { Tamanho: 'TKL', Switch: 'Mecânico de baixo perfil', Iluminação: 'RGB' }],
+  ['Logitech G', 'G915 X LIGHTSPEED TKL', 'Sem fio', { Tamanho: 'TKL', Switch: 'Mecânico de baixo perfil', Iluminação: 'RGB' }],
+  ['Logitech G', 'PRO X TKL', 'Sem fio', { Tamanho: 'TKL', Switch: 'Mecânico', Iluminação: 'RGB' }],
+  ['Logitech G', 'G413 SE', 'Com fio', { Tamanho: 'Completo', Switch: 'Mecânico', Iluminação: null }],
+  ['Logitech G', 'G713', 'Com fio', { Tamanho: 'TKL', Switch: 'Mecânico', Iluminação: 'RGB' }],
+  ['Razer', 'Huntsman V3 Pro Tenkeyless', 'Com fio', { Tamanho: 'TKL', Switch: 'Óptico analógico', Iluminação: 'RGB' }],
+  ['Razer', 'BlackWidow V4 Pro', 'Com fio', { Tamanho: 'Completo', Switch: 'Mecânico', Iluminação: 'RGB' }],
+  ['Razer', 'DeathStalker V2 Pro Tenkeyless', 'Sem fio', { Tamanho: 'TKL', Switch: 'Óptico de baixo perfil', Iluminação: 'RGB' }],
+  ['Razer', 'Ornata V3 Tenkeyless', 'Com fio', { Tamanho: 'TKL', Switch: 'Mecha-membrana', Iluminação: 'RGB' }],
+  ['Razer', 'BlackWidow V4 Tenkeyless HyperSpeed', 'Sem fio', { Tamanho: 'TKL', Switch: 'Mecânico', Iluminação: 'RGB' }],
 ]
 const headset: Seed[] = [
-  ['Logitech G', 'PRO X 2 LIGHTSPEED', 'Sem fio', { Microfone: 'Remov�vel', �udio: 'Surround', Peso: null }],
-  ['Logitech G', 'G733 LIGHTSPEED', 'Sem fio', { Microfone: 'Remov�vel', �udio: 'Surround', Peso: null }],
-  ['Logitech G', 'G535 LIGHTSPEED', 'Sem fio', { Microfone: 'Flip-to-mute', �udio: 'Est�reo', Peso: null }],
-  ['Logitech G', 'G435 LIGHTSPEED', 'Sem fio', { Microfone: 'Integrado', �udio: 'Est�reo', Peso: null }],
-  ['Logitech G', 'G335', 'Com fio', { Microfone: 'Flip-to-mute', �udio: 'Est�reo', Peso: null }],
-  ['Razer', 'BlackShark V2 Pro', 'Sem fio', { Microfone: 'Remov�vel', �udio: 'Surround', Peso: null }],
-  ['Razer', 'Kraken V4', 'Sem fio', { Microfone: 'Retr�til', �udio: 'Surround', Peso: null }],
-  ['Razer', 'Barracuda X', 'Sem fio', { Microfone: 'Remov�vel', �udio: 'Surround', Peso: null }],
-  ['Razer', 'Kraken V4 X', 'Com fio', { Microfone: 'Retr�til', �udio: 'Surround', Peso: null }],
-  ['Razer', 'BlackShark V2 X', 'Com fio', { Microfone: 'Integrado', �udio: 'Surround', Peso: null }],
+  ['Logitech G', 'PRO X 2 LIGHTSPEED', 'Sem fio', { Microfone: 'Removível', Áudio: 'Surround', Peso: null }],
+  ['Logitech G', 'G733 LIGHTSPEED', 'Sem fio', { Microfone: 'Removível', Áudio: 'Surround', Peso: null }],
+  ['Logitech G', 'G535 LIGHTSPEED', 'Sem fio', { Microfone: 'Flip-to-mute', Áudio: 'Estéreo', Peso: null }],
+  ['Logitech G', 'G435 LIGHTSPEED', 'Sem fio', { Microfone: 'Integrado', Áudio: 'Estéreo', Peso: null }],
+  ['Logitech G', 'G335', 'Com fio', { Microfone: 'Flip-to-mute', Áudio: 'Estéreo', Peso: null }],
+  ['Razer', 'BlackShark V2 Pro', 'Sem fio', { Microfone: 'Removível', Áudio: 'Surround', Peso: null }],
+  ['Razer', 'Kraken V4', 'Sem fio', { Microfone: 'Retrátil', Áudio: 'Surround', Peso: null }],
+  ['Razer', 'Barracuda X', 'Sem fio', { Microfone: 'Removível', Áudio: 'Surround', Peso: null }],
+  ['Razer', 'Kraken V4 X', 'Com fio', { Microfone: 'Retrátil', Áudio: 'Surround', Peso: null }],
+  ['Razer', 'BlackShark V2 X', 'Com fio', { Microfone: 'Integrado', Áudio: 'Surround', Peso: null }],
 ]
 
 export const categories: { id: Category; label: string; plural: string; icon: string }[] = [
-  { id: 'mouse', label: 'Mouse', plural: 'Mouses', icon: '?' },
-  { id: 'teclado', label: 'Teclado', plural: 'Teclados', icon: '?' },
-  { id: 'headset', label: 'Headset', plural: 'Headsets', icon: '?' },
+  { id: 'mouse', label: 'Mouse', plural: 'Mouses', icon: '◉' },
+  { id: 'teclado', label: 'Teclado', plural: 'Teclados', icon: '▦' },
+  { id: 'headset', label: 'Headset', plural: 'Headsets', icon: '◕' },
 ]
 
 export const products: Product[] = (Object.entries({ mouse, teclado, headset }) as [Category, Seed[]][])
   .flatMap(([category, seeds]) => seeds.map(([brand, name, connection, specs]) => ({
     id: `${category}-${brand}-${name}`.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/-$/, ''),
     category, brand, name, connection,
-    summary: `${brand} � ${connection.toLowerCase()} � ${category}`,
+    summary: `${brand} · ${connection.toLowerCase()} · ${category}`,
     specs,
     source: sources[category][brand],
   })))
 
 export const labels: Record<Category, string[]> = {
-  mouse: ['Conex�o', 'Formato', 'Sensor', 'Peso'],
-  teclado: ['Conex�o', 'Tamanho', 'Switch', 'Ilumina��o'],
-  headset: ['Conex�o', 'Microfone', '�udio', 'Peso'],
+  mouse: ['Conexão', 'Formato', 'Sensor', 'Peso'],
+  teclado: ['Conexão', 'Tamanho', 'Switch', 'Iluminação'],
+  headset: ['Conexão', 'Microfone', 'Áudio', 'Peso'],
 }
 
 export function getSpec(product: Product, label: string): string {
-  return label === 'Conex�o' ? product.connection : product.specs[label] ?? 'N�o informado'
+  return label === 'Conexão' ? product.connection : product.specs[label] ?? 'Não informado'
 }

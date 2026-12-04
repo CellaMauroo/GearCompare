@@ -11,8 +11,8 @@ export function filterProducts(products: Product[], category: Category, query: s
 export function toggleSelection(ids: string[], product: Product, catalog: Product[]): { ids: string[]; error?: string } {
   if (ids.includes(product.id)) return { ids: ids.filter(id => id !== product.id) }
   const selected = catalog.filter(item => ids.includes(item.id))
-  if (selected.some(item => item.category !== product.category)) return { ids, error: 'Compare apenas produtos da mesma categoria. Limpe a sele��o para trocar de categoria.' }
-  if (ids.length >= 3) return { ids, error: 'Voc� pode comparar at� tr�s modelos. Remova um item para adicionar outro.' }
+  if (selected.some(item => item.category !== product.category)) return { ids, error: 'Compare apenas produtos da mesma categoria. Limpe a seleção para trocar de categoria.' }
+  if (ids.length >= 3) return { ids, error: 'Você pode comparar até três modelos. Remova um item para adicionar outro.' }
   return { ids: [...ids, product.id] }
 }
 
