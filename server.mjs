@@ -1,5 +1,5 @@
 import { createServer } from 'node:http'
-import { readFile, stat } from 'node:fs/promises'
+import { readFile } from 'node:fs/promises'
 import { extname, resolve, sep } from 'node:path'
 
 const root = resolve('dist')
@@ -10,10 +10,7 @@ createServer(async (request, response) => {
   const pathname = new URL(request.url ?? '/', 'http://localhost').pathname
   const requested = resolve(root, '.' + decodeURIComponent(pathname))
   if (requested !== root && !requested.startsWith(root + sep)) { response.writeHead(403).end(); return }
-  let target = requested
-  try {
-    if (!(await stat(target)).isFile()) target = resolve(root, 'index.html')
-  } catch { target = extname(target) ? requested : resolve(root, 'index.html') }
+  const target = extname(requested) ? requested : resolve(root, 'index.html')
   try {
     const contents = await readFile(target)
     response.writeHead(200, { 'content-type': mime[extname(target)] ?? 'application/octet-stream', 'x-content-type-options': 'nosniff' })
