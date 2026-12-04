@@ -35,12 +35,12 @@ O lockfile fixa versões de dependências. `npm audit --audit-level=high` bloque
 
 ## Build, artefato e deploy
 
-`npm run build` valida tipos e gera `dist/`. A execução de CI preserva esse diretório como artefato. A publicação planejada é no Railway conectado à branch `main`, com **Wait for CI** ativado para que um commit com checks falhos não seja implantado. Railway executará `npm run build` e `npm start`, servindo o build do commit aprovado. O domínio público será registrado aqui após o deploy.
+`npm run build` valida tipos e gera `dist/`. A execução de CI preserva esse diretório como artefato. A aplicação está publicada no [Railway](https://gearcompare-production.up.railway.app), conectada à branch `main`, com **Wait for CI** ativado. O Railway gera o build e executa `npm start`; o domínio público aponta para a porta 8080, fornecida pela variável `PORT`. O healthcheck consulta `/`.
 
 ## Monitoramento
 
-`.github/workflows/monitor.yml` verifica a URL pública a cada seis horas e também pode ser acionado manualmente. A URL virá da variável de repositório `APP_URL`. O workflow exige HTTP válido e o identificador `GearCompare` na página, tenta até três vezes e registra o resultado no histórico do Actions. A primeira execução real será vinculada após o deploy.
+`.github/workflows/monitor.yml` verifica a URL pública a cada seis horas e também pode ser acionado manualmente. A URL virá da variável de repositório `APP_URL`. O workflow exige HTTP válido e o identificador `GearCompare` na página, tenta até três vezes e registra o resultado no histórico do Actions. A [primeira execução manual](https://github.com/CellaMauroo/GearCompare/actions/runs/47267961408) passou depois da publicação.
 
 ## Evidências e apresentação
 
-Os links de PRs, execuções de CI, artefato, deploy e monitoramento serão adicionados conforme ocorrerem. O vídeo final deverá mostrar o código, branches e PRs, teste de bloqueio, validações, build, deploy, aplicação pública e monitoramento. A entrega no Moodle terá três links: este repositório, a aplicação publicada e o vídeo.
+Evidências: [PR #1 integrada](https://github.com/CellaMauroo/GearCompare/pull/1), [CI](https://github.com/CellaMauroo/GearCompare/actions/runs/47267324605), [segurança](https://github.com/CellaMauroo/GearCompare/actions/runs/47267324586), [artefato de build](https://github.com/CellaMauroo/GearCompare/actions/runs/47267324605#artifacts), [aplicação pública](https://gearcompare-production.up.railway.app) e [monitoramento](https://github.com/CellaMauroo/GearCompare/actions/runs/47267961408). O vídeo final deverá mostrar o código, branches e PRs, teste de bloqueio, validações, build, deploy, aplicação pública e monitoramento. A entrega no Moodle terá três links: este repositório, a aplicação publicada e o vídeo.
