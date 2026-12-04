@@ -12,6 +12,8 @@ As ilustrações dos cartões são elementos gráficos originais, sem fotografia
 
 Requer Node.js 22 e npm.
 
+O arquivo `.npmrc` usa `legacy-peer-deps=true` porque a versão do npm no runner falhou ao resolver um conjunto de peers opcionais do Vitest. O lockfile foi gerado no CI e o pipeline usa `npm ci` para instalação reproduzível; isso não desativa a auditoria de vulnerabilidades.
+
 ```bash
 npm ci
 npm run dev
