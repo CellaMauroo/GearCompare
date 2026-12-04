@@ -19,7 +19,7 @@ npm ci
 npm run dev
 ```
 
-`npm run lint`, `npm run typecheck`, `npm test` e `npm run build` executam as validações. Para servir o build, rode `npm start` depois do build. A aplicação usa `localStorage` apenas para a seleção de comparação.
+`npm run lint`, `npm run typecheck`, `npm test` e `npm run build` executam as validações. O Vitest mede cobertura das regras em `src/logic.ts` e exige ao menos 75% das linhas. Para servir o build, rode `npm start` depois do build. A aplicação usa `localStorage` apenas para a seleção de comparação.
 
 ## Branches e versionamento
 
