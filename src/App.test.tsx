@@ -9,7 +9,7 @@ describe('fluxo do comparador', () => {
     render(<App />)
     const search = screen.getByRole('textbox', { name: 'Buscar por modelo ou marca' })
     fireEvent.change(search, { target: { value: 'G502 X LIGHTSPEED' } })
-    expect(screen.getByText('1 modelo encontrado')).toBeInTheDocument()
+    expect(document.querySelector('.result-line')).toHaveTextContent('1 modelo encontrado')
     fireEvent.change(search, { target: { value: 'modelo inexistente' } })
     expect(screen.getByText('Nenhum modelo encontrado.')).toBeInTheDocument()
   })
